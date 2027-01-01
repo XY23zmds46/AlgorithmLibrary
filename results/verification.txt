@@ -1,0 +1,83 @@
+15.1.0
+PASS display.h
+PASS fastio.h
+PASS graph.h
+PASS heap.h
+PASS inth.h
+PASS maths.h
+PASS matrix.h
+PASS ordered_array.h
+PASS polynomial.h
+PASS sequence.h
+Private access checks passed
+PASS mci
+Sequence
+Containers
+Graph
+Numbers
+IO
+Matrix
+Series
+Flow
+PASS regression
+PASS macros
+PASS unlocked
+sqrt integral 953 2.79776e-14
+inverse residual 4.44089e-16
+PASS round2
+PASS round3
+PASS round4
+Round 5 passed
+PASS round5
+Round 6 passed
+PASS round6
+Round 7 passed
+PASS round7
+product max error 0
+dense determinant 0.975352
+PASS round8
+Round 9 passed
+PASS round9
+PASS concurrency
+PASS lifetime4
+Array lifetime checks passed
+PASS lifetime7
+32 24 24
+PASS stress3
+PASS example
+product max error 0
+dense determinant 0.975352
+PASS round8-Derase_edge_enable
+product max error 0
+dense determinant 0.975352
+PASS round8-DinDegree_counter
+product max error 0
+dense determinant 0.975352
+PASS round8-DoutDegree_counter
+product max error 0
+dense determinant 0.975352
+PASS round8-all
+Round 9 passed
+PASS round9-Derase_edge_enable
+Round 9 passed
+PASS round9-DinDegree_counter
+Round 9 passed
+PASS round9-DoutDegree_counter
+Round 9 passed
+PASS round9-all
+Round 9 passed
+PASS round9-debug-all
+PASS round3-debug
+PASS round4-debug
+PASS lifetime4-debug
+Array lifetime checks passed
+PASS lifetime7-debug
+Round 7 passed
+PASS round7-debug
+product max error 0
+dense determinant 0.975352
+PASS round8-debug
+Round 9 passed
+PASS round9-debug
+PASS concurrency-debug
+All checks passed.
